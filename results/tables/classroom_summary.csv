@@ -1,0 +1,4 @@
+detector,detector_key,optimal_threshold,num_images,total_true_faces,total_pred_faces,mae,rmse,mbe,exact_match_rate,within_1_rate,mape_pct,mean_ms,fps
+Haar Cascade,haar,6,10,102,49,6.3,8.456,-5.3,0.0,0.2,58.81,77.82,12.85
+dlib HOG,hog,-0.4,10,102,57,4.9,7.74,-4.5,0.1,0.3,40.37,449.81,2.22
+CNN (ResNet-10 SSD),cnn,0.15,10,102,46,5.6,8.319,-5.6,0.1,0.2,44.71,20.82,48.02

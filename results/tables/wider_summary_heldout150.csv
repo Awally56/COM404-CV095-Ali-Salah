@@ -1,0 +1,4 @@
+detector,detector_key,optimal_threshold,precision,recall,f1,tp,fp,fn,count_mae,mean_ms,fps
+Haar Cascade,haar,6,0.6991,0.2372,0.3542,223,96,717,4.6067,59.46,16.82
+dlib HOG,hog,-0.4,0.823,0.2819,0.42,265,57,675,4.3467,331.96,3.01
+CNN (ResNet-10 SSD),cnn,0.15,0.7554,0.2596,0.3864,244,79,696,4.46,17.75,56.34
